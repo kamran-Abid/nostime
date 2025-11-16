@@ -1,0 +1,134 @@
+.new-record-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.new-record-form h2 {
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #e0e0e0;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #404040;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background: #1e1e1e;
+    color: #ffffff;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="date"]:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #8b9aff;
+    background: #252525;
+    box-shadow: 0 0 0 3px rgba(139, 154, 255, 0.2);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.checkbox-group {
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #404040;
+}
+
+.checkbox-label {
+    display: flex !important;
+    align-items: center;
+    cursor: pointer;
+    gap: 12px;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    margin: 0;
+    flex-shrink: 0;
+    accent-color: #8b9aff;
+}
+
+.checkbox-text {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #ffffff;
+    flex-shrink: 0;
+    line-height: 1.5;
+    display: flex;
+    align-items: start;
+}
+
+.checkbox-hint {
+    font-size: 0.9rem;
+    color: #b0b0b0;
+    margin-left: auto;
+    text-align: right;
+    max-width: 300px;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #8b9aff 0%, #a78bfa 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(139, 154, 255, 0.4);
+    margin-top: 10px;
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(139, 154, 255, 0.6);
+}
+
+.submit-button:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .new-record-form h2 {
+        font-size: 1.5rem;
+    }
+
+    .checkbox-hint {
+        max-width: 100%;
+        text-align: left;
+        margin-left: 0;
+        margin-top: 8px;
+    }
+
+    .checkbox-label {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
